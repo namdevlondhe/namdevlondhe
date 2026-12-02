@@ -30,7 +30,7 @@ Before automotive, I shipped 100+ Android apps across OTT, education, retail and
 | [android-clean-arch-template](https://github.com/namdevlondhe/android-clean-arch-template) | Multi-module Clean Architecture, convention plugins, offline-first, CI |
 | [ott-player-sample](https://github.com/namdevlondhe/ott-player-sample) | HLS/DASH/Widevine on phone and TV |
 | [play-billing-oauth-sample](https://github.com/namdevlondhe/play-billing-oauth-sample) | Play Billing subscriptions + Google/Microsoft/Dropbox sign-in |
-| rn-native-bridge *(coming soon)* | React Native Turbo Module that wraps native hardware |
+| [rn-native-bridge](https://github.com/namdevlondhe/rn-native-bridge) | React Native Turbo Module for barcode scanners and receipt printers |
 
 ## 🛠️ Tooling
 | Project | What it shows |
