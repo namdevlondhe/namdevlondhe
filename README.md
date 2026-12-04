@@ -28,6 +28,7 @@ Before automotive, I shipped 100+ Android apps across OTT, education, retail and
 | Project | What it shows |
 |---|---|
 | [android-clean-arch-template](https://github.com/namdevlondhe/android-clean-arch-template) | Multi-module Clean Architecture, convention plugins, offline-first, CI |
+| [vehicle-garage](https://github.com/namdevlondhe/vehicle-garage) | Full MVVM + Clean Architecture app in Compose: VIN decoding, live safety recalls, offline-first, WorkManager alerts |
 | [ott-player-sample](https://github.com/namdevlondhe/ott-player-sample) | HLS/DASH/Widevine on phone and TV |
 | [play-billing-oauth-sample](https://github.com/namdevlondhe/play-billing-oauth-sample) | Play Billing subscriptions + Google/Microsoft/Dropbox sign-in |
 | [rn-native-bridge](https://github.com/namdevlondhe/rn-native-bridge) | React Native Turbo Module for barcode scanners and receipt printers |
