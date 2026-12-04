@@ -36,7 +36,7 @@ Before automotive, I shipped 100+ Android apps across OTT, education, retail and
 | Project | What it shows |
 |---|---|
 | [aspice-trace](https://github.com/namdevlondhe/aspice-trace) | Requirement → code → test traceability matrix and gap report, with CI quality gates (ASPICE SWE.1–SWE.6) |
-| xts-report-analyzer *(coming soon)* | CTS/VTS result dashboard |
+| [xts-report-analyzer](https://github.com/namdevlondhe/xts-report-analyzer) | CTS/VTS result dashboard with root-cause clusters, baseline diff and a known-failures gate |
 
 ## 📫 Contact
 [LinkedIn](https://www.linkedin.com/in/namdev-londhe-363b4725)
