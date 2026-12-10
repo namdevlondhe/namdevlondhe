@@ -11,6 +11,7 @@ Before automotive, I shipped 100+ Android apps across OTT, education, retail and
 ![AOSP](https://img.shields.io/badge/AOSP-3DDC84?logo=android&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white)
 ![ExoPlayer](https://img.shields.io/badge/Media3%20%2F%20ExoPlayer-FF0000)
+![MQTT](https://img.shields.io/badge/MQTT-660066?logo=mqtt&logoColor=white)
 ![React Native](https://img.shields.io/badge/React%20Native-20232A?logo=react)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter)
 
@@ -31,6 +32,11 @@ Before automotive, I shipped 100+ Android apps across OTT, education, retail and
 | [ott-player-sample](https://github.com/namdevlondhe/ott-player-sample) | HLS/DASH/Widevine on phone and TV |
 | [play-billing-oauth-sample](https://github.com/namdevlondhe/play-billing-oauth-sample) | Play Billing subscriptions + Google/Microsoft/Dropbox sign-in |
 | [rn-native-bridge](https://github.com/namdevlondhe/rn-native-bridge) | React Native Turbo Module for barcode scanners and receipt printers |
+
+## 🏠 IoT
+| Project | What it shows |
+|---|---|
+| [smart-home-mqtt](https://github.com/namdevlondhe/smart-home-mqtt) | MQTT smart home: Home Assistant-style discovery, a server-side automation hub, simulated devices, Compose app with Device Controls, Docker |
 
 ## 🛠️ Tooling
 | Project | What it shows |
